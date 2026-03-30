@@ -1,0 +1,13 @@
+.caja {
+    width: 300px;
+       
+    /* Padding: Espacio interno */
+    padding: 15px;
+    
+    /* Border: El borde visible */
+    border: 1px solid #ccc; /* Borde sólido verde oscuro */
+    
+    /* Margin: Espacio externo */
+    margin: 20px;
+}
+

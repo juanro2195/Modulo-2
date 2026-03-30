@@ -1,0 +1,23 @@
+/* Selector agrupado */
+h1, h2, h3 {
+  font-family: 'Verdana', sans-serif;
+}
+
+/* Selector descendiente para nav#menu-principal */
+#menu-principal a {
+  text-decoration: none;
+  color: black;
+}
+
+/*
+#menu-principal ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+
+}*/ 
+#menu-principal li {
+  margin: 0;
+}
